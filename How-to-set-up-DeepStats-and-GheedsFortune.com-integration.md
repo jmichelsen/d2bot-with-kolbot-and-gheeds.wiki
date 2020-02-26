@@ -14,7 +14,8 @@ File: Paladin.YourChar.js
 		Config.DeepStats.API.Token = "YOURAPI KEY HERE"; // Go to GheedsFortune.com/accounts/profile for your token
 		Config.DeepStats.SOJReportsEnabled = true;
 		Config.DeepStats.DCloneReportsEnabled = true;
-		Config.DeepStats.FileLogOnly = false;```
+		Config.DeepStats.FileLogOnly = false;
+```
 
 In this example, `StatsEnabled` is true, to start logging. Setting that to false turns off all the deepstat logging functionality.
 `Config.DeepStats.SOJReportsEnabled = true;` and `Config.DeepStats.DCloneReportsEnabled = true;` are also set to true in this example. This will send a report to gheedsfortune when SOJ sales occur on your server, and this updates the [Diablo Clone Hunt page](https://gheedsfortune.com/diablo-clone-hunt/). These are optional params but help everyone :)
