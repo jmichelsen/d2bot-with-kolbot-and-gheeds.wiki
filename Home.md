@@ -1,11 +1,12 @@
-# Update your kolbot with necessary files
+# How to set up DeepStats and GheedsFortune.com integration
+## Update your kolbot with necessary files
 There are files in this fork that don't exist in the base kolbot repo that you will need to report stats to Gheedsfortune.
 This is a diff showing all the changes you need locally: 
 https://github.com/jmichelsen/d2bot-with-kolbot-and-gheeds/compare/dca8906..c5ff233
 
 You can copy just the green pieces into their respective files locally, and then download the files that are missing entirely from your local kolbot into place where they are listed in the above diff comparison.
 
-# Get your API Key
+## Get your API Key
 Hop over to https://GheedsFortune.com/accounts/login/ to sign up. Once you sign up, you'll be directed to your profile page which contains your API key. Copy that, and place it into your char config file. Here's an example:
 
 File: Paladin.YourChar.js
