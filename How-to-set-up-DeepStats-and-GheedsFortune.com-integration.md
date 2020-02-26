@@ -9,7 +9,12 @@ You can copy just the green pieces into their respective files locally, and then
 Hop over to https://GheedsFortune.com/accounts/login/ to sign up. Once you sign up, you'll be directed to your profile page which contains your API key. Copy that, and place it into your char config file. Here's an example:
 
 File: Paladin.YourChar.js
-```	// DeepStats item logging and reporting
+```	
+	Scripts.UserAddon = true; // !!!YOU MUST SET THIS TO FALSE IF YOU WANT TO RUN BOSS/AREA SCRIPTS!!!
+
+### you can paste your deepstats config right under the UserAddon line or anywhere else in your char file ###
+
+       // DeepStats item logging and reporting
 	Config.DeepStats.StatsEnabled = true;
 		Config.DeepStats.API.Token = "YOURAPI KEY HERE"; // Go to GheedsFortune.com/accounts/profile for your token
 		Config.DeepStats.SOJReportsEnabled = true;
