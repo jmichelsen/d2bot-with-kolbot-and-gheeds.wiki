@@ -15,7 +15,7 @@ File: Paladin.YourChar.js
 
        // DeepStats item logging and reporting
 	Config.DeepStats.StatsEnabled = true;
-		Config.DeepStats.API.Token = **"YOURAPI KEY HERE";**
+		Config.DeepStats.API.Token = "YOURAPI KEY HERE";
 		Config.DeepStats.SOJReportsEnabled = true;
 		Config.DeepStats.DCloneReportsEnabled = true;
 		Config.DeepStats.FileLogOnly = false;
